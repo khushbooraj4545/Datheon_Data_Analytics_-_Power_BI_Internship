@@ -1,41 +1,34 @@
-# Superstore Sales – Exploratory Data Analysis (EDA)
+# Datheon Data Analytics & Power BI Internship
 
-## Project Overview
-This project focuses on Exploratory Data Analysis (EDA) of a Superstore retail sales dataset to understand sales performance, profitability, monthly trends, product category performance, and the relationship between discounts and profit.
+This repository contains three data analytics and business intelligence projects completed as part of the Datheon Internship.
 
-## Objectives
-- Analyze overall sales and profit performance.
-- Identify monthly sales trends.
-- Compare sales and profit across product categories.
-- Analyze the relationship between discount levels and profitability.
-- Extract meaningful business insights from the dataset.
+## Projects
+
+### Project 1: Superstore Sales – Exploratory Data Analysis (EDA)
+- Data analysis using Python.
+- Libraries: Pandas, NumPy, Matplotlib and Seaborn.
+- Analyzed sales trends, profitability and discount impact.
+- Folder: `data/` and `notebooks/`
+
+### Project 2: Power BI Sales Dashboard
+- Created an interactive Power BI dashboard.
+- Analyzed sales and profit performance.
+- Presented business insights using visualizations.
+- Folder: `Project_2_PowerBI_Sales_Dashboard/`
+
+### Project 3: Customer Cohort and Churn Analytics
+- Analyzed customer retention and churn behavior.
+- Used IBM Telco Customer Churn dataset.
+- Created customer cohort analysis and churn visualizations.
+- Folder: `Project_3_Customer_Cohort_Churn_Analytics/`
 
 ## Tools & Technologies
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Microsoft Power BI
+- Data Analysis and Visualization
 
-## Analysis Performed
-- Data inspection and cleaning
-- Overall business KPI analysis
-- Monthly sales trend analysis
-- Category-wise sales analysis
-- Category-wise profit analysis
-- Discount vs. profit analysis
+## Internship
+Completed as part of the Datheon Data Analytics & Power BI Internship.
 
-## Key Insights
-- Technology generated the highest revenue among the three product categories.
-- Technology generated the highest overall profit, followed by Office Supplies.
-- Furniture generated comparatively low profit despite having the second-highest sales.
-- Higher discount levels were associated with lower average profitability in the analyzed dataset.
-- The analysis identified fluctuations in monthly sales and highlighted high-performing months.
-
-## Project Files
-- `Superstore_Sales_EDA.ipynb` – Notebook containing the analysis, visualizations and insights.
-- `superstore_sales.csv` – Dataset used for the analysis.
-
-## Conclusion
-This project helped explore retail sales data, identify profitability patterns, analyze sales trends, and extract insights that can support better business decisions.
